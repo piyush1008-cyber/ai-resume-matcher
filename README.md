@@ -1,6 +1,7 @@
 # AI Resume Matcher
 
 [![CI](https://github.com/piyush1008-cyber/ai-resume-matcher/actions/workflows/ci.yml/badge.svg)](https://github.com/piyush1008-cyber/ai-resume-matcher/actions)
+[![Live Browser Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-6366f1?style=flat&logo=googlechrome&logoColor=white)](https://piyush1008-cyber.github.io/portfolio/ai-resume-matcher.html)
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://streamlit.io)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
